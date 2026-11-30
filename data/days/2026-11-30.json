@@ -1,0 +1,133 @@
+{
+ "date": "2026-11-30",
+ "weekday": 0,
+ "weekday_zh": "一",
+ "cat": "world",
+ "cat_zh": "政治／國際",
+ "source": "The Guardian",
+ "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
+ "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+ "summary": [
+  "What started as one artist’s response to being cut out of a music video has exploded, becoming a driving force in Nigeria’s cultural landscape",
+  "As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth.",
+  "In 2022, one of his beats became popular on TikTok, and a version featuring ad-libbed vocals from a hypeman sent it viral. He was invited to the music video shoot in Lagos and thought his big break had finally come, but when the video was released, he was absent."
+ ],
+ "summary_zh": [
+  "最初，一位藝術家對被從音樂錄影帶中刪除的反應已經爆炸，成為尼日利亞文化景觀的推動力",
+  "身為尼日利亞中部城市伊洛林的學生，拉瓦爾·哈比卜·科拉 (Lawal Habeeb Kola) 喜歡待在宿舍房間裡創作節奏，而不是回到他出生在拉各斯的家，拉各斯是他出生的更瘋狂的城市。",
+  "2022 年，他的一首歌曲在 TikTok 上流行起來，其中一個由炒作者即興演唱的版本迅速走紅。他受邀參加在拉各斯拍攝音樂錄影帶，並以為自己的重大突破終於到來，但當影片發佈時，他卻缺席了。"
+ ],
+ "words": [
+  {
+   "word": "hostel",
+   "form": "hostel",
+   "ipa": "hˈɑstʌɫ",
+   "freq": 1.254,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "A commercial overnight lodging place, with dormitory accommodation and shared facilities, especially a youth hostel.",
+      "(South Africa, South Asia) A university or school dormitory, a place of accommodation for students.",
+      "(not US) A temporary refuge for the homeless providing a bed and sometimes food."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(intransitive) To stay in a hostel during one's travels.",
+      "(transitive) To lodge (a person) in a hostel."
+     ]
+    }
+   ],
+   "zh_main": "旅館",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "宿舍",
+      "招待所"
+     ]
+    }
+   ],
+   "synonyms": [
+    "hostelry",
+    "inn",
+    "lodge"
+   ],
+   "sentence": "As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth."
+  },
+  {
+   "word": "frenetic",
+   "form": "frenetic",
+   "ipa": "frʌnˈɛtɪk",
+   "freq": 0.398,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "Frenzied and frantic, harried; having extreme enthusiasm or energy.",
+      "(obsolete) Mentally deranged, insane.",
+      "(obsolete, medicine) Characterised by manifestations of delirium or madness."
+     ]
+    },
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "One who is frenetic."
+     ]
+    }
+   ],
+   "zh_main": "狂熱的",
+   "zh": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "terms": [
+      "狂熱的",
+      "發狂的"
+     ]
+    },
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "發狂者"
+     ]
+    }
+   ],
+   "synonyms": [
+    "agitated",
+    "frantic",
+    "frenzied",
+    "phrenetic"
+   ],
+   "sentence": "As a student in the central Nigerian city of Ilorin, Lawal Habeeb Kola loved staying in his hostel room to produce beats rather than returning to his family house in Lagos, the more frenetic city of his birth."
+  },
+  {
+   "word": "hypeman",
+   "form": "hypeman",
+   "ipa": "hˈaɪpmʌn",
+   "freq": 0.0,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "Alternative spelling of hype man. [A hip-hop performer responsible for backup rapping and singing and increasing an audience’s excitement with call-and-response chants.]"
+     ]
+    }
+   ],
+   "zh_main": "炒作者",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "In 2022, one of his beats became popular on TikTok, and a version featuring ad-libbed vocals from a hypeman sent it viral."
+  }
+ ],
+ "built": "2026-11-30T11:55+08:00"
+}

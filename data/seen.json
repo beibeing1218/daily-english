@@ -1,10 +1,5 @@
 {
  "words": {
-  "obesity": "2026-09-30",
-  "simulate": "2026-09-30",
-  "glucagon": "2026-09-30",
-  "researcher": "2026-09-30",
-  "participant": "2026-09-30",
   "groundwater": "2026-10-01",
   "reservoir": "2026-10-01",
   "replenished": "2026-10-01",
@@ -323,7 +318,10 @@
   "wriggle": "2026-11-28",
   "breeches": "2026-11-28",
   "retelling": "2026-11-28",
-  "glitzy": "2026-11-28"
+  "glitzy": "2026-11-28",
+  "hostel": "2026-11-30",
+  "frenetic": "2026-11-30",
+  "hypeman": "2026-11-30"
  },
  "urls": [
   "https://www.theguardian.com/music/2026/sep/25/taylor-swift-the-life-of-a-showgirl-the-encore-review",
@@ -390,6 +388,7 @@
   "https://theconversation.com/recent-sinking-of-russian-vessels-abroad-shows-the-russia-ukraine-war-has-officially-gone-global-297352",
   "https://e360.yale.edu/digest/data-center-pollution-deaths",
   "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
-  "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema"
+  "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+  "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind"
  ]
 }
