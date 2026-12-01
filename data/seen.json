@@ -1,11 +1,5 @@
 {
  "words": {
-  "groundwater": "2026-10-01",
-  "reservoir": "2026-10-01",
-  "replenished": "2026-10-01",
-  "uplift": "2026-10-01",
-  "patchy": "2026-10-01",
-  "channelling": "2026-10-01",
   "deforestation": "2026-10-02",
   "drought": "2026-10-02",
   "hillside": "2026-10-02",
@@ -321,7 +315,9 @@
   "glitzy": "2026-11-28",
   "hostel": "2026-11-30",
   "frenetic": "2026-11-30",
-  "hypeman": "2026-11-30"
+  "hypeman": "2026-11-30",
+  "constructive": "2026-12-01",
+  "flatline": "2026-12-01"
  },
  "urls": [
   "https://www.theguardian.com/music/2026/sep/25/taylor-swift-the-life-of-a-showgirl-the-encore-review",
@@ -389,6 +385,7 @@
   "https://e360.yale.edu/digest/data-center-pollution-deaths",
   "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
   "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
-  "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind"
+  "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+  "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants"
  ]
 }

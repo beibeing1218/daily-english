@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-01",
+  "weekday_zh": "二",
+  "cat": "business",
+  "cat_zh": "商業／經濟",
+  "source": "The Guardian",
+  "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
+  "n_words": 2
+ },
+ {
   "date": "2026-11-30",
   "weekday_zh": "一",
   "cat": "world",

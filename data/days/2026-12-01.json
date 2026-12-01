@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-01",
+ "weekday": 1,
+ "weekday_zh": "二",
+ "cat": "business",
+ "cat_zh": "商業／經濟",
+ "source": "The Guardian",
+ "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
+ "url": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
+ "summary": [
+  "Firm’s shares rise after it says it is in ‘constructive’ talks with banks including Barclays, HSBC, Lloyds and NatWest",
+  "UK annual house price growth flatlines in weakest performance in nearly three years",
+  "UK annual house price growth flatlines in weakest performance in nearly three years"
+ ],
+ "summary_zh": [
+  "該公司表示正在與巴克萊銀行、匯豐銀行、勞埃德銀行和國民威斯敏斯特銀行等銀行進行「建設性」談判，股價上漲",
+  "英國年度房價成長持平，表現近三年來最弱",
+  "英國年度房價成長持平，表現近三年來最弱"
+ ],
+ "words": [
+  {
+   "word": "constructive",
+   "form": "constructive",
+   "ipa": "kʌnstrˈʌktɪv",
+   "freq": 7.503,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "Carefully considered and meant to be helpful.",
+      "Serving a useful purpose.",
+      "Relating to or causing construction."
+     ]
+    }
+   ],
+   "zh_main": "建設性的",
+   "zh": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "terms": [
+      "建設性的",
+      "構造上的"
+     ]
+    }
+   ],
+   "synonyms": [
+    "creative",
+    "formative",
+    "inferential",
+    "positive",
+    "reconstructive"
+   ],
+   "sentence": "Firm’s shares rise after it says it is in ‘constructive’ talks with banks including Barclays, HSBC, Lloyds and NatWest"
+  },
+  {
+   "word": "flatline",
+   "form": "flatlines",
+   "ipa": "fɫˈætɫaɪn",
+   "freq": 0.005,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(medicine, cardiology) An asystole; the absence of heart contractions or brain waves.",
+      "The disappearance of the rhythmic peaks displayed on a heart monitor.",
+      "(also figurative) An unchanging state, as indicated in a graph of a variable over time."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(intransitive, medicine, cardiology, of the heart) To stop beating.",
+      "(intransitive, medicine, cardiology, by extension) To die.",
+      "(informal, transitive) To remain at the same level, without development; or, to fall."
+     ]
+    }
+   ],
+   "zh_main": "平線",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "UK annual house price growth flatlines in weakest performance in nearly three years"
+  }
+ ],
+ "built": "2026-12-01T19:27+08:00"
+}
