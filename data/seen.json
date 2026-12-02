@@ -1,15 +1,5 @@
 {
  "words": {
-  "deforestation": "2026-10-02",
-  "drought": "2026-10-02",
-  "hillside": "2026-10-02",
-  "gully": "2026-10-02",
-  "barley": "2026-10-02",
-  "eroded": "2026-10-02",
-  "cultivate": "2026-10-02",
-  "ostensibly": "2026-10-03",
-  "colliery": "2026-10-03",
-  "unashamedly": "2026-10-03",
   "prioritise": "2026-10-04",
   "columnist": "2026-10-04",
   "wellbeing": "2026-10-04",
@@ -317,7 +307,17 @@
   "frenetic": "2026-11-30",
   "hypeman": "2026-11-30",
   "constructive": "2026-12-01",
-  "flatline": "2026-12-01"
+  "flatline": "2026-12-01",
+  "pragmatism": "2026-12-03",
+  "intransigence": "2026-12-03",
+  "paralyzing": "2026-12-03",
+  "eroding": "2026-12-03",
+  "analyst": "2026-12-03",
+  "semiautonomous": "2026-12-03",
+  "amid": "2026-12-03",
+  "solidified": "2026-12-03",
+  "merge": "2026-12-03",
+  "govern": "2026-12-03"
  },
  "urls": [
   "https://www.theguardian.com/music/2026/sep/25/taylor-swift-the-life-of-a-showgirl-the-encore-review",
@@ -386,6 +386,7 @@
   "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
   "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
   "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-  "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants"
+  "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
+  "https://theconversation.com/iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-success-now-it-risks-falling-apart-297223"
  ]
 }

@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-03",
+ "weekday": 3,
+ "weekday_zh": "四",
+ "cat": "science",
+ "cat_zh": "科學／健康",
+ "source": "The Conversation",
+ "title": "Iraq’s Kurdistan region was once heralded as a model of power-sharing success – now it risks falling apart",
+ "url": "https://theconversation.com/iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-success-now-it-risks-falling-apart-297223",
+ "summary": [
+  "As power passed to a new generation of Kurdish leaders, pragmatism gave way to intransigence, paralyzing institutions and eroding leverage and international support.",
+  "After the U.S. invasion of Iraq in 2003, many analysts hailed the semiautonomous Kurdistan region as “the other Iraq” for its peace and stability relative to the rest of the country.",
+  "The notion of a Kurdistan region as politically distinct – already seeded in the early 1990s amid the First Gulf War – was solidified by a historic power-sharing agreement in 2006, which saw the rival Kurdish parties – the Kurdistan Democratic Party (KDP) and the Patriotic Union of Kurdistan (PUK) – merge and govern together."
+ ],
+ "summary_zh": [
+  "隨著權力移交給新一代庫德族領導人，實用主義被頑固主義所取代，導致機構癱瘓，影響力和國際支持受到削弱。",
+  "2003年美國入侵伊拉克後，許多分析人士將半自治的庫德斯坦地區譽為“另一個伊拉克”，因為該地區相對於該國其他地區而言比較和平與穩定。",
+  "庫德斯坦地區在政治上具有獨特性的概念 — — 早在 1990 年代初第一次海灣戰爭期間就已萌芽 — — 並因 2006 年曆史性的權力分享協議而得到鞏固，庫德敵對政黨 — — 庫德民主黨 (KDP) 和庫德斯坦愛國聯盟 (PUK) — — 合併並共同執政。"
+ ],
+ "words": [
+  {
+   "word": "pragmatism",
+   "form": "pragmatism",
+   "ipa": "prˈægmʌtɪzʌm",
+   "freq": 2.109,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "The pursuit of practicality over aesthetic qualities; a concentration on facts rather than emotions or ideals.",
+      "(philosophy) The idea that beliefs are identified with the actions of a believer, and the truth of beliefs with success of those actions in securing a believer's goals; the doctrine that ideas must be looked at in terms of their practical effects and consequences.",
+      "(politics) The theory that political problems should be met with practical solutions rather than ideological ones."
+     ]
+    }
+   ],
+   "zh_main": "實用主義",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "實用主義",
+      "寫實派"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "As power passed to a new generation of Kurdish leaders, pragmatism gave way to intransigence, paralyzing institutions and eroding leverage and international support."
+  },
+  {
+   "word": "intransigence",
+   "form": "intransigence",
+   "ipa": "ɪntrˈænsʌdʒʌns",
+   "freq": 0.537,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "Unwillingness to change one's views or to agree."
+     ]
+    }
+   ],
+   "zh_main": "不妥協",
+   "zh": [],
+   "synonyms": [
+    "intransigency"
+   ],
+   "sentence": "As power passed to a new generation of Kurdish leaders, pragmatism gave way to intransigence, paralyzing institutions and eroding leverage and international support."
+  },
+  {
+   "word": "paralyzing",
+   "form": "paralyzing",
+   "ipa": "pˈɛrʌɫaɪzɪŋ",
+   "freq": 0.448,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "That paralyzes."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(transitive) To render unable to move; to immobilize.",
+      "(transitive) To render unable to function properly.",
+      "(transitive) To afflict with paralysis."
+     ]
+    }
+   ],
+   "zh_main": "癱瘓的",
+   "zh": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "使 ... 麻痺",
+      "使 ... 麻痹"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "As power passed to a new generation of Kurdish leaders, pragmatism gave way to intransigence, paralyzing institutions and eroding leverage and international support."
+  },
+  {
+   "word": "eroding",
+   "form": "eroding",
+   "ipa": "ɪrˈoʊdɪŋ",
+   "freq": 0.725,
+   "meanings": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "To wear away by abrasion, corrosion, or chemical reaction.",
+      "(figurative) To destroy gradually by an ongoing process."
+     ]
+    },
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(geology) the mechanical process of wearing or grinding something down (as by particles washing over it)"
+     ]
+    }
+   ],
+   "zh_main": "侵蝕",
+   "zh": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "侵蝕",
+      "沖刷",
+      "腐蝕"
+     ]
+    }
+   ],
+   "synonyms": [
+    "erosion",
+    "wearing"
+   ],
+   "sentence": "As power passed to a new generation of Kurdish leaders, pragmatism gave way to intransigence, paralyzing institutions and eroding leverage and international support."
+  },
+  {
+   "word": "analyst",
+   "form": "analysts",
+   "ipa": "ˈænʌɫʌst",
+   "freq": 6.17,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "Someone who analyzes.",
+      "Someone who is an analytical thinker.",
+      "A financial analyst; a business analyst."
+     ]
+    }
+   ],
+   "zh_main": "分析師",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "分解者",
+      "分析人士"
+     ]
+    }
+   ],
+   "synonyms": [
+    "psychoanalyst"
+   ],
+   "sentence": "After the U.S. invasion of Iraq in 2003, many analysts hailed the semiautonomous Kurdistan region as “the other Iraq” for its peace and stability relative to the rest of the country."
+  },
+  {
+   "word": "semiautonomous",
+   "form": "semiautonomous",
+   "ipa": "sɛmiɔtˈɑnʌmʌs",
+   "freq": 0.113,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "Partially, but not fully, autonomous."
+     ]
+    }
+   ],
+   "zh_main": "半自主的",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "After the U.S. invasion of Iraq in 2003, many analysts hailed the semiautonomous Kurdistan region as “the other Iraq” for its peace and stability relative to the rest of the country."
+  },
+  {
+   "word": "amid",
+   "form": "amid",
+   "ipa": "ʌmˈɪd",
+   "freq": 5.82,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "Archaic form of amide. [(organic chemistry) Any derivative of an oxoacid in which the hydroxyl group has been replaced with an amino or substituted amino group; especially such derivatives of a carboxylic acid, the carboxamides or acid amides]"
+     ]
+    }
+   ],
+   "zh_main": "之中",
+   "zh": [
+    {
+     "pos": "u",
+     "pos_zh": "其他",
+     "terms": [
+      "在 ... 之中",
+      "在其間"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "The notion of a Kurdistan region as politically distinct – already seeded in the early 1990s amid the First Gulf War – was solidified by a historic power-sharing agreement in 2006, which saw the rival Kurdish parties – the Kurdistan Democratic Party (KDP) and the Patriotic Union of Kurdistan (PUK) – merge and govern together."
+  },
+  {
+   "word": "solidified",
+   "form": "solidified",
+   "ipa": "sʌɫˈɪdʌfaɪd",
+   "freq": 0.927,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "changed into a solid mass"
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(intransitive) To become solid; to freeze, set.",
+      "(transitive) To make solid; convert into a solid body.",
+      "(transitive) To concentrate; consolidate, reinforce."
+     ]
+    }
+   ],
+   "zh_main": "凝固的",
+   "zh": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "固化"
+     ]
+    }
+   ],
+   "synonyms": [
+    "coagulated",
+    "solid"
+   ],
+   "sentence": "The notion of a Kurdistan region as politically distinct – already seeded in the early 1990s amid the First Gulf War – was solidified by a historic power-sharing agreement in 2006, which saw the rival Kurdish parties – the Kurdistan Democratic Party (KDP) and the Patriotic Union of Kurdistan (PUK) – merge and govern together."
+  },
+  {
+   "word": "merge",
+   "form": "merge",
+   "ipa": "mˈɝdʒ",
+   "freq": 3.706,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "The joining together of multiple sources.",
+      "(syntax) Within the Minimalist Program, a fundamental operation of syntactic construction"
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(transitive, intransitive) To combine into a whole.",
+      "To blend gradually into something else."
+     ]
+    }
+   ],
+   "zh_main": "合併",
+   "zh": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "合併",
+      "並入",
+      "併入",
+      "並吞",
+      "併吞"
+     ]
+    }
+   ],
+   "synonyms": [
+    "blend",
+    "coalesce",
+    "combine",
+    "commingle",
+    "conflate"
+   ],
+   "sentence": "The notion of a Kurdistan region as politically distinct – already seeded in the early 1990s amid the First Gulf War – was solidified by a historic power-sharing agreement in 2006, which saw the rival Kurdish parties – the Kurdistan Democratic Party (KDP) and the Patriotic Union of Kurdistan (PUK) – merge and govern together."
+  },
+  {
+   "word": "govern",
+   "form": "govern",
+   "ipa": "gˈʌvɝn",
+   "freq": 6.761,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "The act of governing"
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(transitive) To make and administer the public policy and affairs of; to exercise sovereign authority in.",
+      "(intransitive) To exercise political authority; to run a government.",
+      "(transitive) To control the actions or behavior of; to keep under control; to restrain."
+     ]
+    }
+   ],
+   "zh_main": "治理",
+   "zh": [
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "治理",
+      "經紀"
+     ]
+    }
+   ],
+   "synonyms": [
+    "order",
+    "regularize",
+    "regulate",
+    "rule"
+   ],
+   "sentence": "The notion of a Kurdistan region as politically distinct – already seeded in the early 1990s amid the First Gulf War – was solidified by a historic power-sharing agreement in 2006, which saw the rival Kurdish parties – the Kurdistan Democratic Party (KDP) and the Patriotic Union of Kurdistan (PUK) – merge and govern together."
+  }
+ ],
+ "built": "2026-12-03T01:59+08:00"
+}
