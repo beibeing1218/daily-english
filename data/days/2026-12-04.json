@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-04",
+ "weekday": 4,
+ "weekday_zh": "五",
+ "cat": "environment",
+ "cat_zh": "環境／氣候",
+ "source": "Yale E360",
+ "title": "A Plan to Sell Off U.S. Public Lands Comes with Steep Risks",
+ "url": "https://e360.yale.edu/features/public-lands-sale-interior-department",
+ "summary": [
+  "In its latest strategic plan, the U.S. Department of the Interior signaled its intent to sell off public lands to state and local governments. A former top agency official says the move could lead to more development, less recreation, and weaker protections for wildlife.",
+  "Last month, Interior Secretary Doug Burgum announced an unprecedented proposal to shrink America’s public lands. Outlined in the Interior Department’s latest strategic plan, it departs from decades of federal policy and raises serious questions about the future of wildlife, clean water, and livelihoods tied to outdoor recreation.",
+  "The plan says Interior “will work to decrease the size of the federal estate by offering to states, localities, and Tribes the opportunity to purchase federal lands.” It says the action will allow the agency to instead focus on those lands it deems “nationally significant,” but the 28-page document neither defines “nationally significant” nor identifies the specific parcels of land for sale. It does, however, call for exchanges of land, right-of-way agreements, and direct transfers that support development, such as drilling for oil and gas, mining, and the construction of pipelines."
+ ],
+ "summary_zh": [
+  "美國內政部在其最新戰略計劃中表示有意向州和地方政府出售公共土地。一位前最高機構官員表示，此舉可能會導致更多的開發、更少的娛樂活動以及對野生動物的保護減弱。",
+  "上個月，內政部長道格·布爾古姆宣布了一項史無前例的縮小美國公共土地的提案。內政部最新的戰略計劃概述了這一計劃，它背離了數十年的聯邦政策，並對野生動物、清潔水和與戶外休閒相關的生計的未來提出了嚴重問題。",
+  "該計劃稱，內政部“將通過向州、地方和部落提供購買聯邦土地的機會來努力縮小聯邦地產的規模。”它表示，這一行動將使該機構能夠專注於那些它認為“具有全國意義”的土地，但這份長達 28 頁的文件既沒有定義“具有全國意義”，也沒有指出待售的具體地塊。然而，它確實呼籲交換土地、通行權協議以及支持發展的直接轉讓，例如石油和天然氣鑽探、採礦和管道建設。"
+ ],
+ "words": [
+  {
+   "word": "livelihood",
+   "form": "livelihoods",
+   "ipa": "ɫˈaɪvɫihʊd",
+   "freq": 3.227,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "A means of providing the necessities of life for oneself (for example, a job or income).",
+      "(now rare) Property which brings in an income; an estate.",
+      "(obsolete) The course of someone's life; a person's lifetime, or their manner of living; conduct, behaviour."
+     ]
+    }
+   ],
+   "zh_main": "生計",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "生計",
+      "飯碗",
+      "生活"
+     ]
+    }
+   ],
+   "synonyms": [
+    "keep",
+    "living",
+    "support",
+    "sustenance"
+   ],
+   "sentence": "Outlined in the Interior Department’s latest strategic plan, it departs from decades of federal policy and raises serious questions about the future of wildlife, clean water, and livelihoods tied to outdoor recreation."
+  },
+  {
+   "word": "outdoor",
+   "form": "outdoor",
+   "ipa": "ˈaʊtdɔr",
+   "freq": 5.893,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "Situated in, designed to be used in, or carried on in the open air.",
+      "Pertaining to charity administered or received away from, or independently from, a workhouse or other institution."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(in some African communities) To publicly display a child after it has been named"
+     ]
+    }
+   ],
+   "zh_main": "戶外的",
+   "zh": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "terms": [
+      "戶外",
+      "室外"
+     ]
+    }
+   ],
+   "synonyms": [
+    "out-of-door",
+    "outside"
+   ],
+   "sentence": "Outlined in the Interior Department’s latest strategic plan, it departs from decades of federal policy and raises serious questions about the future of wildlife, clean water, and livelihoods tied to outdoor recreation."
+  },
+  {
+   "word": "locality",
+   "form": "localities",
+   "ipa": "ɫoʊkˈæɫʌti",
+   "freq": 5.241,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "An area or district considered as the site of certain activities; a neighbourhood.",
+      "(geography) A built-up area, i.e. a city, town or village",
+      "The features or surroundings of a particular place."
+     ]
+    }
+   ],
+   "zh_main": "地點",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "方"
+     ]
+    }
+   ],
+   "synonyms": [
+    "neighborhood",
+    "neighbourhood",
+    "vicinity"
+   ],
+   "sentence": "The plan says Interior “will work to decrease the size of the federal estate by offering to states, localities, and Tribes the opportunity to purchase federal lands.” It says the action will allow the agency to instead focus on those lands it deems “nationally significant,” but the 28-page document neither defines “nationally significant” nor identifies the specific parcels of land for sale."
+  },
+  {
+   "word": "parcels",
+   "form": "parcels",
+   "ipa": "pˈɑrsʌɫz",
+   "freq": 1.716,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(rail transport, UK, dated, in the plural) A parcels train, normally carrying nothing but parcels."
+     ]
+    }
+   ],
+   "zh_main": "包裹",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "郵包"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "The plan says Interior “will work to decrease the size of the federal estate by offering to states, localities, and Tribes the opportunity to purchase federal lands.” It says the action will allow the agency to instead focus on those lands it deems “nationally significant,” but the 28-page document neither defines “nationally significant” nor identifies the specific parcels of land for sale."
+  },
+  {
+   "word": "pipeline",
+   "form": "pipelines",
+   "ipa": "pˈaɪpɫaɪn",
+   "freq": 3.661,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "A conduit made of pipes used to convey water, gas or petroleum, etc.",
+      "A channel (either physical or logical) by which information is transmitted sequentially (that is, the first information in is the first information out).",
+      "(figurative) A system or process through which something is conducted."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(transitive) To convey by a system of pipes.",
+      "(transitive) To lay a system of pipes through.",
+      "(computing, transitive) To design (a microchip etc.) so that processing takes place in efficient stages, the output of each stage being fed as input to the next."
+     ]
+    }
+   ],
+   "zh_main": "管道",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "管道",
+      "傳遞途徑"
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "terms": [
+      "傳遞途徑"
+     ]
+    }
+   ],
+   "synonyms": [
+    "grapevine",
+    "line"
+   ],
+   "sentence": "It does, however, call for exchanges of land, right-of-way agreements, and direct transfers that support development, such as drilling for oil and gas, mining, and the construction of pipelines."
+  }
+ ],
+ "built": "2026-12-04T05:58+08:00"
+}
