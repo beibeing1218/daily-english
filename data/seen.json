@@ -1,11 +1,5 @@
 {
  "words": {
-  "newsroom": "2026-10-05",
-  "detained": "2026-10-05",
-  "crackdown": "2026-10-05",
-  "investigative": "2026-10-05",
-  "unlicensed": "2026-10-05",
-  "outlawed": "2026-10-05",
   "sainsbury": "2026-10-06",
   "merger": "2026-10-06",
   "exploratory": "2026-10-06",
@@ -319,7 +313,15 @@
   "outdoor": "2026-12-04",
   "locality": "2026-12-04",
   "parcels": "2026-12-04",
-  "pipeline": "2026-12-04"
+  "pipeline": "2026-12-04",
+  "sizzling": "2026-12-05",
+  "exes": "2026-12-05",
+  "steamy": "2026-12-05",
+  "blockbuster": "2026-12-05",
+  "thriller": "2026-12-05",
+  "cliffhanger": "2026-12-05",
+  "suspense": "2026-12-05",
+  "anticipation": "2026-12-05"
  },
  "urls": [
   "https://www.theguardian.com/music/2026/sep/25/taylor-swift-the-life-of-a-showgirl-the-encore-review",
@@ -390,6 +392,7 @@
   "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
   "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
   "https://theconversation.com/iraqs-kurdistan-region-was-once-heralded-as-a-model-of-power-sharing-success-now-it-risks-falling-apart-297223",
-  "https://e360.yale.edu/features/public-lands-sale-interior-department"
+  "https://e360.yale.edu/features/public-lands-sale-interior-department",
+  "https://www.theguardian.com/tv-and-radio/2026/dec/04/the-sizzling-return-of-doctor-foster-series-three"
  ]
 }

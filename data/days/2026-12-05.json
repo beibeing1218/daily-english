@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-05",
+ "weekday": 5,
+ "weekday_zh": "六",
+ "cat": "culture",
+ "cat_zh": "文化／藝術",
+ "source": "The Guardian",
+ "title": "‘There will be sex!’ Doctor Foster returns for a final dose of toxic love, dirty dinner parties and slutdrops",
+ "url": "https://www.theguardian.com/tv-and-radio/2026/dec/04/the-sizzling-return-of-doctor-foster-series-three",
+ "summary": [
+  "Suranne Jones is back as the sizzling GP for one last appointment. From tense wedding bells to naughty exes and even ghost sex in the kitchen – this is a prescription for steamy drama not to be missed",
+  "The Doctor will see you soon. But then never again. Doctor Foster, the BBC’s blockbuster psychological thriller, is returning for its third and final series. After nearly a decade off our screens, its explosive comeback is set to be the first talking point drama of 2027. Its creator wouldn’t have it any other way. “This show was designed to have big cliffhangers,” says writer Mike Bartlett. “If we’ve got it right, there will be suspense, speculation, anticipation – and hopefully the right ending.”"
+ ],
+ "summary_zh": [
+  "蘇蘭瓊斯（Suranne Jones）作為炙手可熱的全科醫生回來進行最後一次預約。從緊張的婚禮鐘聲到頑皮的前任，甚至廚房裡的幽靈性愛——這是不容錯過的熱辣戲劇的處方",
+  "醫生很快就會來看你。但後來再也沒有了。 BBC 的热门心理惊悚片《福斯特医生》第三季也是最后一季即将回归。在淡出银幕近十年后，它的爆炸性回归将成为 2027 年第一部话题剧。它的創作者別無選擇。 “这部剧的设计初衷是悬念十足，”编剧迈克·巴特利特 (Mike Bartlett) 说道。 “如果我们做对了，就会有悬念、猜测、期待——并希望有正确的结局。”"
+ ],
+ "words": [
+  {
+   "word": "sizzling",
+   "form": "sizzling",
+   "ipa": "sˈɪzʌɫɪŋ",
+   "freq": 0.322,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "(informal) Exciting and intensely emotional or sexual.",
+      "(informal) Very skilful or impressive.",
+      "Hot enough to make a hissing sound."
+     ]
+    },
+    {
+     "pos": "v",
+     "pos_zh": "動詞",
+     "defs": [
+      "(intransitive) To be exciting or dazzling.",
+      "(intransitive) To make the sound of water boiling on a hot surface.",
+      "(transitive, informal) To cook (something) in a manner which causes that sound."
+     ]
+    },
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "Such a hissing sound."
+     ]
+    }
+   ],
+   "zh_main": "鐵板的",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "嘶"
+     ]
+    }
+   ],
+   "synonyms": [
+    "boiling",
+    "hot",
+    "red-hot"
+   ],
+   "sentence": "Suranne Jones is back as the sizzling GP for one last appointment."
+  },
+  {
+   "word": "exes",
+   "form": "exes",
+   "ipa": "ˈɛksɪz",
+   "freq": 0.037,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(slang) Expenses.",
+      "(costermongers) The number six.",
+      "(gambling) Odds of six to one."
+     ]
+    }
+   ],
+   "zh_main": "前任",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "費用",
+      "開支"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "From tense wedding bells to naughty exes and even ghost sex in the kitchen – this is a prescription for steamy drama not to be missed"
+  },
+  {
+   "word": "steamy",
+   "form": "steamy",
+   "ipa": "stˈimi",
+   "freq": 0.376,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "(colloquial, figurative) Erotic.",
+      "Warm and humid; full of steam.",
+      "Resembling or characteristic of steam."
+     ]
+    }
+   ],
+   "zh_main": "熱氣騰騰的",
+   "zh": [],
+   "synonyms": [
+    "muggy",
+    "sticky",
+    "wet"
+   ],
+   "sentence": "From tense wedding bells to naughty exes and even ghost sex in the kitchen – this is a prescription for steamy drama not to be missed"
+  },
+  {
+   "word": "blockbuster",
+   "form": "blockbuster",
+   "ipa": "bɫˈɑkbʌstɝ",
+   "freq": 0.292,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(informal) Something, such as a film or book, that sustains exceptional and widespread popularity and achieves enormous sales, as opposed to a box office bomb.",
+      "(informal) Something, especially an event or a film, book or other creative work, that is intended to achieve high sales (perhaps indicated by large budgets or high advertising spending) or that is conceived on a large or epic scale",
+      "(slang) Anything very large or powerful; a whopper."
+     ]
+    }
+   ],
+   "zh_main": "重磅炸彈",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "Doctor Foster, the BBC’s blockbuster psychological thriller, is returning for its third and final series."
+  },
+  {
+   "word": "thriller",
+   "form": "thriller",
+   "ipa": "θrˈɪɫɝ",
+   "freq": 0.568,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(film, literature) A suspenseful, sensational genre of story, book, play, film.",
+      "(generally) Something that thrills.",
+      "(beverages) A sharp, usually sweetened herbal tea flavored with a fruit or berry."
+     ]
+    }
+   ],
+   "zh_main": "驚悚片",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "Doctor Foster, the BBC’s blockbuster psychological thriller, is returning for its third and final series."
+  },
+  {
+   "word": "cliffhanger",
+   "form": "cliffhangers",
+   "ipa": "kɫˈɪfhæŋɝ",
+   "freq": 0.03,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "(narratology) An ending or stopping point calculated to leave a story unresolved, in order to create suspense.",
+      "(by extension) An outcome which is awaited with keen anticipation, especially one which is delayed for a period of time or which is not known until the last minute."
+     ]
+    }
+   ],
+   "zh_main": "懸念",
+   "zh": [],
+   "synonyms": [],
+   "sentence": "“This show was designed to have big cliffhangers,” says writer Mike Bartlett."
+  },
+  {
+   "word": "suspense",
+   "form": "suspense",
+   "ipa": "sʌspˈɛns",
+   "freq": 2.187,
+   "meanings": [
+    {
+     "pos": "adj",
+     "pos_zh": "形容詞",
+     "defs": [
+      "(obsolete) Held or lifted up; held or prevented from proceeding.",
+      "(obsolete) Expressing, or proceeding from, suspense or doubt."
+     ]
+    },
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "the pleasurable emotion of anticipation and excitement regarding the outcome or climax of a book, film etc.",
+      "The unpleasant emotion of anxiety or apprehension in an uncertain situation.",
+      "The condition of being suspended; cessation for a time."
+     ]
+    }
+   ],
+   "zh_main": "懸念",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "懸念"
+     ]
+    }
+   ],
+   "synonyms": [],
+   "sentence": "“If we’ve got it right, there will be suspense, speculation, anticipation – and hopefully the right ending.”"
+  },
+  {
+   "word": "anticipation",
+   "form": "anticipation",
+   "ipa": "æntɪsʌpˈeɪʃʌn",
+   "freq": 5.281,
+   "meanings": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "defs": [
+      "The eagerness associated with waiting for something to occur.",
+      "The act of anticipating, taking up, placing, or considering something beforehand, or before the proper time in natural order.",
+      "(finance) Prepayment of a debt, generally in order to pay less interest."
+     ]
+    }
+   ],
+   "zh_main": "預期",
+   "zh": [
+    {
+     "pos": "n",
+     "pos_zh": "名詞",
+     "terms": [
+      "預期",
+      "懸念",
+      "預料"
+     ]
+    }
+   ],
+   "synonyms": [
+    "expectancy",
+    "expectation",
+    "foresight",
+    "prediction"
+   ],
+   "sentence": "“If we’ve got it right, there will be suspense, speculation, anticipation – and hopefully the right ending.”"
+  }
+ ],
+ "built": "2026-12-05T12:02+08:00"
+}
